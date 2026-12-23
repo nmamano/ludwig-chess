@@ -16,7 +16,6 @@ export default defineConfig({
     },
   },
   server: {
-    host: true,
     proxy: {
       // Dev: Vite proxies the WebSocket + health check to the Bun server.
       // Override RTC_BACKEND_URL when :3000 is already occupied by another app.
